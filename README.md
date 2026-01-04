@@ -7,17 +7,28 @@ This repository demonstrates **production-grade image inference** using
 
 .
 ├── client
+
 │ ├── triton_infer.py # Triton HTTP client for inference
+
 │ ├── params.yaml # Inference configuration
+
 │ ├── imagenet_classes.txt # ImageNet labels
+
 │ ├── input_images/ # Input images (ignored in git)
+
 │ └── output_images/ # Output images (ignored in git)
+
 │
 └── model_repository
+
 └── resnet18
+
 ├── config.pbtxt # Triton model config
+
 └── 1
+
 └── model.plan # TensorRT engine (NOT committed)
+
 
 
 ## Requirements
